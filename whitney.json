@@ -1,0 +1,153 @@
+{
+	"title": {
+		"media": {
+			"url": "HintonGeoffrey.avif",
+			"caption": "Geoffrey Hinton, pioneering computer scientist known as the Godfather of Deep Learning.",
+			"credit": "<a href='https://wikimedia.org'>Wikimedia Commons</a>"
+		},
+		"text": {
+			"headline": "Geoffrey Hinton:<br/>The Full Machine Learning Timeline",
+			"text": "<p>A comprehensive history tracing Geoffrey Hinton's monumental breakthroughs, algorithms, and career shifts across decades of AI development.</p>"
+		}
+	},
+	"events": [
+		{
+			"media": {
+				"url": "backpropagation.webp",
+				"caption": "Visual graph detailing backpropagation signal mechanics.",
+				"credit": "<a href='https://aicompetence.org/backpropagation-explained-visually/'>Wikimedia Commons</a>"
+			},
+			"start_date": {
+				"year": "1986"
+			},
+			"text": {
+				"headline": "Popularizing Backpropagation",
+				"text": "Hinton co-authored a definitive paper demonstrating how multi-layer neural networks learn internal data representations. This core mathematical foundation revived academic interest in connected artificial systems by proving networks could solve non-linear problems. It allowed software to autonomously discover hidden features by propagating errors backward through its layers."
+			}
+		},
+		{
+			"media": {
+				"url": "interconnected.webp",
+				"caption": "The interconnected node topology of a Boltzmann framework.",
+				"credit": "<a href='https://medium.com/@soumallya160/a-complete-guide-to-boltzmann-machine-deep-learning-7f7ce29b9e09'>Boltzmann Machine Deep learning</a>"
+			},
+			"start_date": {
+				"year": "1986"
+			},
+			"text": {
+				"headline": "The Boltzmann Machine",
+				"text": "This architecture integrated principles of statistical thermodynamics into computational networks to sample complex datasets. By utilizing interconnected units that make probabilistic decisions, it could learn difficult probability distributions without continuous human intervention. This work introduced a framework where noise and probability helped networks escape sub-optimal learning states."
+			}
+		},
+		{
+			"media": {
+				"url": "Deep_belief_net.svg.webp",
+				"caption": "Bipartite graph illustrating Restricted Boltzmann layers.",
+				"credit": "<a href='https://wikimedia.org'>Wikimedia Commons</a>"
+			},
+			"start_date": {
+				"year": "2006"
+			},
+			"text": {
+				"headline": "Deep Belief Networks",
+				"text": "Hinton discovered that stacking Restricted Boltzmann Machines enabled networks to learn deep abstract features efficiently. This layer-by-layer sequential training method initialized networks effectively without getting stuck in mathematical traps, breaking the decades-long AI winter. This crucial strategy revived global interest in the viability of multi-layered deep neural network architectures."
+			}
+		},
+		{
+			"media": {
+				"url": "AcousticModeling.webp",
+				"caption": "Acoustic modeling using deep neural architectures.",
+				"credit": "<a href='https://www.researchgate.net/figure/General-architecture-of-acoustic-modeling-using-GMM-HMM-and-DNN-HMM-approaches_fig1_340245835'>Research Gate</a>"
+			},
+			"start_date": {
+				"year": "2011"
+			},
+			"text": {
+				"headline": "Speech Recognition Revolution",
+				"text": "Hinton collaborated with commercial tech laboratories to apply deep neural models directly to raw acoustic waveforms. This work decimated speech error benchmarks and drove major consumer tech companies to abandon their legacy voice systems. It proved that deep learning was an industrial-grade tool capable of upending real-world markets."
+			}
+		},
+		{
+			"media": {
+				"url": "AlexNet-1.png",
+				"caption": "The historic AlexNet convolutional neural network layout.",
+				"credit": "<a href='https://wiki.imindlabs.com.au/ds/dl/1_models/2-cnn/3_alexnet/'>AlexNet Model</a>"
+			},
+			"start_date": {
+				"year": "2012"
+			},
+			"text": {
+				"headline": "The Historic AlexNet Triumph",
+				"text": "He co-authored the legendary network that won the ImageNet competition by a historic 10.8 percentage point margin. By using parallel graphics processors to train an eight-layer convolutional architecture, the team proved that scaling up data and compute yields unparalleled visual comprehension. This event instantly shifted global technology industries toward deep learning solutions."
+			}
+		},
+		{
+			"media": {
+				"url": "datacenter.jpg",
+				"caption": "Google Brain research infrastructure.",
+				"credit": "<a href='https://www.hpcwire.com/2021/05/20/google-launches-tpu-v4-ai-chips/'>Google Brain</a>"
+			},
+			"start_date": {
+				"year": "2013"
+			},
+			"text": {
+				"headline": "Acquisition by Google Brain",
+				"text": "In 2013 Google acquired Hinton's university startup DNNresearch to scale up his vision and text models across their digital ecosystem. This move injected massive corporate compute resources into deep learning, moving it from university labs into global production software. This collaboration established the modern paradigm of massive, corporate-sponsored AI super-computing centers."
+			}
+		},
+		{
+			"media": {
+				"url": "Knowledgedistillation.jpg",
+				"caption": "Distilling the Knowledge in a Neural Network research layout.",
+				"credit": "<a href='https://medium.com/aiguys/knowledge-distillation-in-neural-networks-37f416ede203'>Medium</a>"
+			},
+			"start_date": {
+				"year": "2015"
+			},
+			"text": {
+				"headline": "Inventing Knowledge Distillation",
+				"text": "At the year of 2015, Hinton developed a methodology to compress massive, power-hungry neural networks down into compact, mobile-friendly designs. By training a smaller 'student' network to mimic the soft probabilities output by a large 'teacher' network, he transferred system intelligence without losing accuracy. This breakthrough bridged the gap between heavy research infrastructure and commercial edge-device applications."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.youtube.com/watch?v=HzilDIhWhrE",
+				"caption": "The ACM A.M. Turing Award is computer science's highest distinction.",
+				"credit": "<a href='https://www.youtube.com/watch?v=HzilDIhWhrE'>ACM</a>"
+			},
+			"start_date": {
+				"year": "2018"
+			},
+			"text": {
+				"headline": "Winning the ACM Turing Award",
+				"text": "The three researchers were jointly honored with computer science's equivalent of the Nobel Prize for their persistent work during decades of industry skepticism. Their unyielding focus laid the groundwork for contemporary computer vision, speech synthesis, and modern language models. This prestigious distinction permanently solidified deep learning as a cornerstone of modern computational science."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.youtube.com/watch?v=DsBGaHywRhs",
+				"caption": "A global shift toward artificial intelligence risk management.",
+				"credit": "<a href='https://www.youtube.com/watch?v=DsBGaHywRhs'>BBC News</a>"
+			},
+			"start_date": {
+				"year": "2023"
+			},
+			"text": {
+				"headline": "Resigning to Warn the World",
+				"text": "Hinton resigned from Google to speak freely about the safety risks associated with rapidly evolving digital networks. He warned that artificial systems could soon surpass human cognition, accelerate misinformation, and present an uncontrollable existential threat if gifted autonomous goals. This landmark decision reframed global regulatory conversations around AI alignment standards."}
+			},
+			{
+					"media": {
+						"url": "https://youtu.be/fg_WUaDjK1s?si=zVMg-g8HfEqWDP01",
+						"caption": "The Nobel Prize medal profile illustration.",
+						"credit": "<a href = 'https://www.nobelprize.org/prizes/physics/2024/press-release/'> Nobel Prize </a>"
+			},
+			"start_date": {
+				"year": "2024"
+			},
+			"text": {
+				"headline": "The Nobel Prize in Physics",
+				"text": "The Royal Swedish Academy of Sciences awarded them the Nobel Prize for adapting physics principles to train computers. By using tools from statistical mechanics to build architectures that store and reconstruct patterns, they bridged physical laws with artificial cognition. This historic cross-disciplinary honor cemented Hinton's legacy as a foundational figure in modern global science.</p>"}
+				}
+			]
+		}
